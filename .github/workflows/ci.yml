@@ -29,10 +29,10 @@ jobs:
           echo "Utilisateur : ${{ github.actor }}"
           echo "Branche : ${{ github.ref }}"
           echo "Java version :"
-          java —version
+          java --version
           echo ""
           echo "Maven version :"
-          mvn —version
+          mvn --version
 
       # Étape 4 : Compiler le projet
       - name: Compiler
